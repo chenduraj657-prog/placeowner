@@ -20,6 +20,7 @@ import Filter from '../Components/Screens/Filter';
 import SiteVisits from '../Components/Screens/SiteVisitsContent';
 import Interiors from '../Components/Screens/InteriorsContent';
 import PropertyDetail from '../Components/Screens/PropertyDetail';
+import LoginMainRedux from '../Container/Login/LoginMain'; 
 const Stack = createNativeStackNavigator();
 
 export default function MainNavigator() {
@@ -32,7 +33,7 @@ export default function MainNavigator() {
         }}
         initialRouteName="Login"
       >
-        <Stack.Screen name="Login" component={LoginRedux} />
+        <Stack.Screen name="Login" component={LoginMainRedux} />
         <Stack.Screen name="Register" component={RegisterRedux} />
         <Stack.Screen name="home" component={BottomTabNavigator} />
         <Stack.Screen name="MainTabs" component={BottomTabNavigator} />

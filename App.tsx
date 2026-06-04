@@ -1,4 +1,3 @@
-import { View, Text } from 'react-native';
 import React from 'react';
 import Nagivation from './src/Navigations/Navigation';
 import Store from './src/Store/Store';

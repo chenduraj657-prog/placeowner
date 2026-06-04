@@ -20,7 +20,7 @@ export class Register extends Component {
         };
         AsyncStorage.setItem('userData', JSON.stringify(userData))
           .then(() => {
-            console.log('User data saved successfully');
+            console.log('User data saved successfully0001');
           })
           .catch(error => {
             console.log('Error saving data:', error);

@@ -45,7 +45,7 @@ const Verification = ({
       AsyncStorage.setItem('userData', JSON.stringify(logindata.user))
         .then(() => {
           console.log('User data saved successfully');
-          navigation.navigate('MainTabs');
+          navigation.navigate('chat');
         })
         .catch(error => {
           console.log('Error saving data:', error);
